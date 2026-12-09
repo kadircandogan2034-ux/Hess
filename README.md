@@ -26,7 +26,7 @@
 ## 🎬 Watch the tour
 
 <div align="center">
-<a href="docs/hess-tour.mp4"><img src="docs/video-thumb.jpg" alt="Watch the 80-second tour of Hess" width="88%"></a>
+<a href="https://kadircandogan2034-ux.github.io/Hess/"><img src="docs/video-thumb.jpg" alt="Watch the 80-second tour of Hess" width="88%"></a>
 <br><sub>80 seconds · research with a live plan, approval cards, the electronics workshop, modules, maintenance and evolution</sub>
 </div>
 
