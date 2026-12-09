@@ -23,6 +23,15 @@
 
 <br>
 
+## 🎬 Watch the tour
+
+<div align="center">
+<a href="docs/hess-tour.mp4"><img src="docs/video-thumb.jpg" alt="Watch the 80-second tour of Hess" width="88%"></a>
+<br><sub>80 seconds · research with a live plan, approval cards, the electronics workshop, modules, maintenance and evolution</sub>
+</div>
+
+<br>
+
 ## 👋 Meet Hess
 
 Hess is a desktop assistant I designed and built for my own daily use, starting in June 2026. You talk to it by
